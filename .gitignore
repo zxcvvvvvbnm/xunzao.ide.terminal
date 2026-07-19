@@ -1,0 +1,19 @@
+# Build / IDE
+.hvigor/
+.idea/
+**/build/
+**/.cxx/
+*.hap
+*.app
+local.properties
+
+# Node / ohpm
+node_modules/
+oh_modules/
+package-lock.json
+oh-package-lock.json5
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
